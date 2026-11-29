@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-28T17:40:18+00:00",
-  "from": "2025-11-29",
-  "to": "2026-11-28",
+  "updated": "2026-11-29T17:59:39+00:00",
+  "from": "2025-11-30",
+  "to": "2026-11-29",
   "scope": "Commits authored by soz223 on the default branches of owned public, non-fork repositories, over the last 365 days. Deduplicated by SHA. This is not the complete GitHub contribution calendar.",
   "repositories": [
     {
@@ -222,9 +222,9 @@
       "forks": 0
     }
   ],
-  "total": 244,
+  "total": 296,
   "ai": 64,
-  "active_days": 32,
+  "active_days": 33,
   "ai_days": 8,
   "tools": {
     "Claude": 54,
@@ -237,11 +237,6 @@
     "HTML": 4
   },
   "days": [
-    {
-      "date": "2025-11-29",
-      "total": 0,
-      "ai": 0
-    },
     {
       "date": "2025-11-30",
       "total": 0,
@@ -2061,9 +2056,430 @@
       "date": "2026-11-28",
       "total": 0,
       "ai": 0
+    },
+    {
+      "date": "2026-11-29",
+      "total": 52,
+      "ai": 0
     }
   ],
   "commits": [
+    {
+      "sha": "fb598b94e278219aebcafb73f150c576ffbc4f21",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/fb598b94e278219aebcafb73f150c576ffbc4f21",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "fb034b0ba28d6416cfc133c6605e9fa9e52f4efe",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/fb034b0ba28d6416cfc133c6605e9fa9e52f4efe",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "f87a9008bce0bf7955aa573372c6700c995c22af",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/f87a9008bce0bf7955aa573372c6700c995c22af",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "f2b66a7d65e558bf6465beb7c1ad13269e6e9145",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/f2b66a7d65e558bf6465beb7c1ad13269e6e9145",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "f10bbcfb4ca980c027a196afd5b25e47db2359e8",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/f10bbcfb4ca980c027a196afd5b25e47db2359e8",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "ee2cadbd16be207687ea4da7062a603790c3d05e",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/ee2cadbd16be207687ea4da7062a603790c3d05e",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "e96207531ae5ba0965944bd3f1d1b0d21f27be51",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/e96207531ae5ba0965944bd3f1d1b0d21f27be51",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "e3d60a44498d68cc55478e2b204c9266b6c7fff8",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/e3d60a44498d68cc55478e2b204c9266b6c7fff8",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "e196def2c50a9aeb2e4e895abd32abe47412b348",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/e196def2c50a9aeb2e4e895abd32abe47412b348",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "de08ab6c2e00c46e91b39b74d14bf0bc42d19c35",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/de08ab6c2e00c46e91b39b74d14bf0bc42d19c35",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "dad7968cdb49314e3e453a16be8bd76e2ffa153c",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/dad7968cdb49314e3e453a16be8bd76e2ffa153c",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "d6f2132baf4132ed3839c576d1bf623d953cb18f",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/d6f2132baf4132ed3839c576d1bf623d953cb18f",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "cfc6e4e1c32f1f9d92dbb8063875109db20ba4c3",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/cfc6e4e1c32f1f9d92dbb8063875109db20ba4c3",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "cc8fdf960cfdcee565d232ee7b7e3dd44b7c3b2d",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/cc8fdf960cfdcee565d232ee7b7e3dd44b7c3b2d",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "ca3f608ef5e6902baca8e45143654a4bd0992bc6",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/ca3f608ef5e6902baca8e45143654a4bd0992bc6",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "c40349cedc7d39ead589677ce09747779a59a1a2",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/c40349cedc7d39ead589677ce09747779a59a1a2",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "c0f76882f0e0e75bc07b7e0d59416849c8b9dc84",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/c0f76882f0e0e75bc07b7e0d59416849c8b9dc84",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "bcb5831eed951b7327f1b8ee91c8d276ab50c679",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/bcb5831eed951b7327f1b8ee91c8d276ab50c679",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "bbbb782a0c341ca7adee6c3eacae1cfb14e2055c",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/bbbb782a0c341ca7adee6c3eacae1cfb14e2055c",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "ba03fbc152dfca1501e1080e65c7309cd05dbf5e",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/ba03fbc152dfca1501e1080e65c7309cd05dbf5e",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "b985b794bc191e0bec8d1b8322010fa03409d867",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/b985b794bc191e0bec8d1b8322010fa03409d867",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "ade07c6033db98e9ed8d26ad4993e881f740d51c",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/ade07c6033db98e9ed8d26ad4993e881f740d51c",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "9bde0712906a0ab28227e249a47e09906dd93b17",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/9bde0712906a0ab28227e249a47e09906dd93b17",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "963925657e59ce8f5c934cb87982de3483196725",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/963925657e59ce8f5c934cb87982de3483196725",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "896c6601a31ae106b40d2f1f60cdc619ee74ef64",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/896c6601a31ae106b40d2f1f60cdc619ee74ef64",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "87e88803c628b21614433203475f86288764b184",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/87e88803c628b21614433203475f86288764b184",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "79cc72d92b65189581c7c90e174405c9e6506805",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/79cc72d92b65189581c7c90e174405c9e6506805",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "793edd3be30d4c9baacc0478ce9a812445ef4f6e",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/793edd3be30d4c9baacc0478ce9a812445ef4f6e",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "7199f8af48cc6b95969ec084bc9256e641531937",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/7199f8af48cc6b95969ec084bc9256e641531937",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "6c82b8969cd2cc2f90f36d3e47ea221a17bc2041",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/6c82b8969cd2cc2f90f36d3e47ea221a17bc2041",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "5db3d6a2df5ff712627bd17a3761a130daa8676f",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/5db3d6a2df5ff712627bd17a3761a130daa8676f",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "5cb8c16951e3ea3d97df7b93cd46bc4f5e2e4191",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/5cb8c16951e3ea3d97df7b93cd46bc4f5e2e4191",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "5c2901ace61fddd1909158fae7df8064d0a24d1f",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/5c2901ace61fddd1909158fae7df8064d0a24d1f",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "569495efd5ac0ee547bd78e144a815ef833bbc8d",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/569495efd5ac0ee547bd78e144a815ef833bbc8d",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "54ddfd520cbcb978c46935d2524190d9f5842c0a",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/54ddfd520cbcb978c46935d2524190d9f5842c0a",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "4a967f4b54d8ea0dc7776a60f3a84a3a3b479f2a",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/4a967f4b54d8ea0dc7776a60f3a84a3a3b479f2a",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "4a741e53e04c71213c02884187909d960bec2888",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/4a741e53e04c71213c02884187909d960bec2888",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "3fe881d6d08fd728937246bae4dde8857f891262",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/3fe881d6d08fd728937246bae4dde8857f891262",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "386a263b8ea424b387b41f16935259f46d7b06b0",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/386a263b8ea424b387b41f16935259f46d7b06b0",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "37527b0aaeaf1a74825525c58fc0079848cbbc77",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/37527b0aaeaf1a74825525c58fc0079848cbbc77",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "27ec49e9903ec09bc075db79ce710c107ed64e7d",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/27ec49e9903ec09bc075db79ce710c107ed64e7d",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "23697b027608eb53727541487e6bcef33075376b",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/23697b027608eb53727541487e6bcef33075376b",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "1e7c49fdc2022ea188f730ad0066a45a5a08ed39",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/1e7c49fdc2022ea188f730ad0066a45a5a08ed39",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "1c96cb7beac3df44b19246a263bff028aea31bf6",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/1c96cb7beac3df44b19246a263bff028aea31bf6",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "1b4f9e5ccc372ac123ccbf56d2357084b119da0f",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/1b4f9e5ccc372ac123ccbf56d2357084b119da0f",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "18a9454e73d7df6208a0d3b92a24ddda72348a61",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/18a9454e73d7df6208a0d3b92a24ddda72348a61",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "17675ec3564b7e8a1553b9b8cc37294143e5773c",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/17675ec3564b7e8a1553b9b8cc37294143e5773c",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "16c00bf9f2b77db442f2e693e10b35b1d27c686c",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/16c00bf9f2b77db442f2e693e10b35b1d27c686c",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "15921cdd319365120a5cd2daac02924d4f387f39",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/15921cdd319365120a5cd2daac02924d4f387f39",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "0b3e85e34594d72822a948a115365da80e516602",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/0b3e85e34594d72822a948a115365da80e516602",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "0330b2f8958f107731633974d9442c2a861846f9",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/0330b2f8958f107731633974d9442c2a861846f9",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
+    {
+      "sha": "00ca17d10ddb1575a2e9d74a8588da4a04f2fbe4",
+      "date": "2026-11-29",
+      "repo": "UniBrain-Agent",
+      "url": "https://github.com/soz223/UniBrain-Agent/commit/00ca17d10ddb1575a2e9d74a8588da4a04f2fbe4",
+      "tools": [],
+      "evidence": "Unattributed"
+    },
     {
       "sha": "f483e885b987c11d1d3700addbdb2c58c8e8d0c1",
       "date": "2026-11-23",
