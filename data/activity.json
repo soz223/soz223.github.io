@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T21:28:05+00:00",
-  "from": "2025-12-09",
-  "to": "2026-12-08",
+  "updated": "2026-12-10T00:13:34+00:00",
+  "from": "2025-12-11",
+  "to": "2026-12-10",
   "scope": "Commits authored by soz223 on the default branches of owned public, non-fork repositories, over the last 365 days. Deduplicated by SHA. This is not the complete GitHub contribution calendar.",
   "repositories": [
     {
@@ -222,9 +222,9 @@
       "forks": 0
     }
   ],
-  "total": 339,
+  "total": 338,
   "ai": 64,
-  "active_days": 37,
+  "active_days": 36,
   "ai_days": 8,
   "tools": {
     "Claude": 54,
@@ -237,16 +237,6 @@
     "HTML": 4
   },
   "days": [
-    {
-      "date": "2025-12-09",
-      "total": 0,
-      "ai": 0
-    },
-    {
-      "date": "2025-12-10",
-      "total": 1,
-      "ai": 0
-    },
     {
       "date": "2025-12-11",
       "total": 3,
@@ -2060,6 +2050,16 @@
     {
       "date": "2026-12-08",
       "total": 1,
+      "ai": 0
+    },
+    {
+      "date": "2026-12-09",
+      "total": 0,
+      "ai": 0
+    },
+    {
+      "date": "2026-12-10",
+      "total": 0,
       "ai": 0
     }
   ],
@@ -4893,14 +4893,6 @@
       "date": "2025-12-11",
       "repo": "img",
       "url": "https://github.com/soz223/img/commit/48277683ed46ad4bf94e144f64d2ea0d547c4894",
-      "tools": [],
-      "evidence": "Unattributed"
-    },
-    {
-      "sha": "2140cb9112e46d3529dec4580d0d7cba8380e1cb",
-      "date": "2025-12-10",
-      "repo": "green-medagentbench",
-      "url": "https://github.com/soz223/green-medagentbench/commit/2140cb9112e46d3529dec4580d0d7cba8380e1cb",
       "tools": [],
       "evidence": "Unattributed"
     }
