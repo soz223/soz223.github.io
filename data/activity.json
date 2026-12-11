@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10T00:13:34+00:00",
-  "from": "2025-12-11",
-  "to": "2026-12-10",
+  "updated": "2026-12-11T02:45:41+00:00",
+  "from": "2025-12-12",
+  "to": "2026-12-11",
   "scope": "Commits authored by soz223 on the default branches of owned public, non-fork repositories, over the last 365 days. Deduplicated by SHA. This is not the complete GitHub contribution calendar.",
   "repositories": [
     {
@@ -222,9 +222,9 @@
       "forks": 0
     }
   ],
-  "total": 338,
+  "total": 335,
   "ai": 64,
-  "active_days": 36,
+  "active_days": 35,
   "ai_days": 8,
   "tools": {
     "Claude": 54,
@@ -237,11 +237,6 @@
     "HTML": 4
   },
   "days": [
-    {
-      "date": "2025-12-11",
-      "total": 3,
-      "ai": 0
-    },
     {
       "date": "2025-12-12",
       "total": 0,
@@ -2059,6 +2054,11 @@
     },
     {
       "date": "2026-12-10",
+      "total": 0,
+      "ai": 0
+    },
+    {
+      "date": "2026-12-11",
       "total": 0,
       "ai": 0
     }
@@ -4869,30 +4869,6 @@
       "date": "2025-12-26",
       "repo": "green-medagentbench",
       "url": "https://github.com/soz223/green-medagentbench/commit/4639b23264d6a1818685ea2b889034e99ec13e6a",
-      "tools": [],
-      "evidence": "Unattributed"
-    },
-    {
-      "sha": "f9ada45acec79473ed0a8053e5ce29c8e918c5ab",
-      "date": "2025-12-11",
-      "repo": "img",
-      "url": "https://github.com/soz223/img/commit/f9ada45acec79473ed0a8053e5ce29c8e918c5ab",
-      "tools": [],
-      "evidence": "Unattributed"
-    },
-    {
-      "sha": "611bed7faa49ca3dd08772d92c2bec6f48a5e1fd",
-      "date": "2025-12-11",
-      "repo": "green-medagentbench",
-      "url": "https://github.com/soz223/green-medagentbench/commit/611bed7faa49ca3dd08772d92c2bec6f48a5e1fd",
-      "tools": [],
-      "evidence": "Unattributed"
-    },
-    {
-      "sha": "48277683ed46ad4bf94e144f64d2ea0d547c4894",
-      "date": "2025-12-11",
-      "repo": "img",
-      "url": "https://github.com/soz223/img/commit/48277683ed46ad4bf94e144f64d2ea0d547c4894",
       "tools": [],
       "evidence": "Unattributed"
     }
