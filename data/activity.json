@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25T16:42:26+00:00",
-  "from": "2025-12-26",
-  "to": "2026-12-25",
+  "updated": "2026-12-26T15:47:11+00:00",
+  "from": "2025-12-27",
+  "to": "2026-12-26",
   "scope": "Commits authored by soz223 on the default branches of owned public, non-fork repositories, over the last 365 days. Deduplicated by SHA. This is not the complete GitHub contribution calendar.",
   "repositories": [
     {
@@ -222,9 +222,9 @@
       "forks": 0
     }
   ],
-  "total": 335,
+  "total": 329,
   "ai": 64,
-  "active_days": 35,
+  "active_days": 34,
   "ai_days": 8,
   "tools": {
     "Claude": 54,
@@ -237,11 +237,6 @@
     "HTML": 4
   },
   "days": [
-    {
-      "date": "2025-12-26",
-      "total": 6,
-      "ai": 0
-    },
     {
       "date": "2025-12-27",
       "total": 0,
@@ -2059,6 +2054,11 @@
     },
     {
       "date": "2026-12-25",
+      "total": 0,
+      "ai": 0
+    },
+    {
+      "date": "2026-12-26",
       "total": 0,
       "ai": 0
     }
@@ -4821,54 +4821,6 @@
       "date": "2026-02-10",
       "repo": "OmniTumorPublic",
       "url": "https://github.com/soz223/OmniTumorPublic/commit/4dd96bdfceb21fe1717da0def5c5fd5d8f2dfcc6",
-      "tools": [],
-      "evidence": "Unattributed"
-    },
-    {
-      "sha": "f916d44f1fba3becbcbba95d9e57233c3f2bb4a3",
-      "date": "2025-12-26",
-      "repo": "green-medagentbench",
-      "url": "https://github.com/soz223/green-medagentbench/commit/f916d44f1fba3becbcbba95d9e57233c3f2bb4a3",
-      "tools": [],
-      "evidence": "Unattributed"
-    },
-    {
-      "sha": "f88c3adbea479487820897c75c533418713e40c6",
-      "date": "2025-12-26",
-      "repo": "agent-test",
-      "url": "https://github.com/soz223/agent-test/commit/f88c3adbea479487820897c75c533418713e40c6",
-      "tools": [],
-      "evidence": "Unattributed"
-    },
-    {
-      "sha": "e8f7b25e86bd4fec6e2ac5994889735e0bf40957",
-      "date": "2025-12-26",
-      "repo": "agent-test",
-      "url": "https://github.com/soz223/agent-test/commit/e8f7b25e86bd4fec6e2ac5994889735e0bf40957",
-      "tools": [],
-      "evidence": "Unattributed"
-    },
-    {
-      "sha": "8d9a22c21d988db8ca5ba9736ffa997e24896111",
-      "date": "2025-12-26",
-      "repo": "agent-test",
-      "url": "https://github.com/soz223/agent-test/commit/8d9a22c21d988db8ca5ba9736ffa997e24896111",
-      "tools": [],
-      "evidence": "Unattributed"
-    },
-    {
-      "sha": "668015607c9792e7762563f60ef2da5caeae9321",
-      "date": "2025-12-26",
-      "repo": "green-medagentbench",
-      "url": "https://github.com/soz223/green-medagentbench/commit/668015607c9792e7762563f60ef2da5caeae9321",
-      "tools": [],
-      "evidence": "Unattributed"
-    },
-    {
-      "sha": "4639b23264d6a1818685ea2b889034e99ec13e6a",
-      "date": "2025-12-26",
-      "repo": "green-medagentbench",
-      "url": "https://github.com/soz223/green-medagentbench/commit/4639b23264d6a1818685ea2b889034e99ec13e6a",
       "tools": [],
       "evidence": "Unattributed"
     }
